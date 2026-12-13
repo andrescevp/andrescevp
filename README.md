@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img src="assets/header-dark.svg" alt="Automatizo procesos reales en pymes españolas, y dejo el código a la vista. Andrés Cevallos, Mentoría 24.">
+  <img src="assets/header-dark.svg" alt="Automatizo procesos reales para empresas, y dejo el código a la vista. Andrés Cevallos, Mentoría 24.">
 </picture>
 
 Ingeniero de datos que automatiza procesos reales en pymes españolas con IA, y
