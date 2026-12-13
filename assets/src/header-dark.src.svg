@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <title>Automatizo procesos reales en pymes españolas, y dejo el código a la vista.</title>
+  <defs>
+    <radialGradient id="aura" cx="640" cy="0" r="720" gradientUnits="userSpaceOnUse" gradientTransform="translate(0 0) scale(1 0.5)">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="0.45" stop-color="#1D4ED8" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#020408" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="80" y1="0" x2="720" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" fill="#09090B"/>
+  <rect width="1280" height="320" fill="url(#aura)"/>
+  <rect x="639.5" y="0" width="1" height="120" fill="url(#beam)"/>
+  <text x="80" y="92" style="font-family:'JetBrains Mono';font-weight:600;font-size:15px;letter-spacing:1.8px;fill:#38BDF8">AUTOMATIZACIÓN CON IA · PYMES 3-250</text>
+  <text x="80" y="172" style="font-family:'Newsreader 72pt';font-weight:400;font-style:normal;font-size:50px;letter-spacing:-1px;fill:#F5F7FA">Automatizo procesos reales en pymes españolas,</text>
+  <text x="80" y="230" style="font-family:'Newsreader 72pt';font-weight:400;font-style:italic;font-size:50px;letter-spacing:-1px;fill:url(#accent)">y dejo el código a la vista.</text>
+  <rect x="80" y="262" width="1120" height="1" fill="#FFFFFF" fill-opacity="0.08"/>
+  <text x="80" y="290" style="font-family:'JetBrains Mono';font-weight:500;font-size:13px;letter-spacing:1.56px;fill:#94A3B8">ANDRÉS CEVALLOS · MENTORÍA 24</text>
+</svg>
