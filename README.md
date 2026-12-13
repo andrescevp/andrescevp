@@ -4,12 +4,12 @@
   <img src="assets/header-dark.svg" alt="Automatizo procesos reales para empresas, y dejo el código a la vista. Andrés Cevallos, Mentoría 24.">
 </picture>
 
-Ingeniero de datos que automatiza procesos reales en pymes españolas con IA, y
+Ingeniero de datos que automatiza procesos reales para empresas con IA, y
 deja el código a la vista para que se pueda comprobar.
 
 → [mentoria24.com](https://www.mentoria24.com) · [LinkedIn](https://www.linkedin.com/in/andres-a-cevallos-prado)
 
-`AUTOMATIZACIÓN CON IA · PYMES 3-250`
+`AUTOMATIZACIÓN CON IA · EMPRESAS 3-250`
 
 Vendo resultado, no tecnología. El entregable es un proceso automatizado y
 documentado, con revisión humana en los puntos críticos. La IA es el motor bajo
